@@ -107,9 +107,10 @@
       "version": "3.14.0.2574"
     },
     "WinDirStat": {
-      "version": "2.9.3",
-      "gitref": "refs/tags/release/v2.9.3",
-      "url": "https://github.com/windirstat/windirstat/releases/tag/release/v2.9.3"
+      "version": "2.10.9",
+      "gitref": "refs/tags/release/v2.10.9",
+      "url": "https://github.com/windirstat/windirstat/releases/tag/release/v2.10.9",
+      "creation_time": "2027-01-01T17:58:46Z"
     },
     "WinRAR": {
       "version": "7.30"
